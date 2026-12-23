@@ -1,0 +1,2001 @@
+
+/* =========================================
+   GOOGLE FONTS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  font-family: 'Poppins', sans-serif;
+  color: #23191A;
+  background: #FFF9F0;
+}
+
+button,
+input {
+  font-family: 'Poppins', sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+  width: 100%;
+  min-height: 70px;
+  padding: 12px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #FFF9F0;
+  position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+z-index: 1000;
+}
+
+/* Logo */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #D4AF75;
+}
+
+/* Brand Name */
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-text strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #720019;
+  line-height: 0.7;
+}
+
+.brand-text small {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+ color:#23191A;
+  margin: 4px 0px 0px;
+}
+
+/* Navigation Links */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.nav-link {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #23191A;
+  padding: 0px 0px 2px;
+  border: none;
+  background: transparent;
+  transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #720019;
+}
+
+.nav-link.active {
+  border-bottom: 1px solid #720019;
+}
+
+/* Navbar Actions */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+.login-btn {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #23191A;
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  transition: color 0.3s;
+}
+
+.login-btn:hover {
+  color: #720019;
+}
+
+.get-started {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #FFFFFF;
+  background-color: #720019;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 30px;
+  transition: background 0.3s;
+}
+
+.get-started:hover {
+  background-color: #700520d9;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+  width: 100%;
+  min-height: calc(100vh );
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 90 2px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #23191A;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  text-align: left;
+}
+
+/* Hero Content Container */
+
+.hero-content {
+  width: 100%;
+  max-width: 850px;
+  margin: 15% 12%;
+  padding: 0;
+}
+
+/* Hero Eyebrow */
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #D4AF75;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  background: #2A1216D9;
+  padding: 3px 8px;
+  border-radius: 30px;
+  border: 1px solid #D4AF75;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.eyebrow-star {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: #D4AF75;
+}
+
+/* Hero Heading */
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 6vw, 55px);
+  font-weight: 500;
+  line-height: 1.13;
+  letter-spacing: -1px;
+  color: #FFF9F0;
+  margin-bottom: 25px;
+}
+
+/* Hero Description */
+
+.hero-description {
+  max-width: 620px;
+  color: #FFF9F0E6;
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Hero Buttons Container */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  margin-top: 35px;
+    border-radius: 25px;
+}
+
+/* Explore Services Button */
+
+.primary-btn {
+  color: #23191A;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  background: #D4AF75;
+  padding: 14px 32px;
+  border: 1px solid #D4AF75;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  background: #FFF9F0;
+  transform: translateY(-2px);
+}
+
+/* Plan Your Wedding Button */
+
+.secondary-btn {
+  color: #FFF9F0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  background: #2A121666;
+  padding: 14px 32px;
+  border: 1px solid #FFF9F0;
+    border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+  background: #2A1216D9;
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(25, 12, 14, 0.7);
+}
+
+.modal {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px 30px;
+  background: #FFF9F0;
+  border-radius: 14px;
+  position: relative;
+  text-align: center;
+}
+
+.modal h2 {
+  font-family: 'Playfair Display', serif;
+  color: #720019;
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.modal p {
+  color: #554243;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.modal-close {
+  position: absolute;
+  right: 17px;
+  top: 10px;
+  border: none;
+  background: none;
+  color: #720019;
+  font-size: 30px;
+}
+
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modal input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #DFD0C0;
+  border-radius: 7px;
+  background: #FFFFFF;
+  outline: none;
+}
+
+.modal input:focus {
+  border-color: #720019;
+}
+
+.form-btn {
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  color: #FFFFFF;
+  background: #720019;
+}
+
+.form-notice {
+  margin-top: 20px;
+  color: #720019 !important;
+}
+
+.modal-services {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.modal-services span {
+  padding: 17px 10px;
+  background: #EFE5D7;
+  border-radius: 8px;
+  color: #720019;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .navbar {
+    padding: 15px 5%;
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .hero-content {
+    margin: 0px 40px;
+  }
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 750px) {
+
+  .navbar {
+    justify-content: center;
+    gap: 16px;
+    padding: 15px 5%;
+  }
+
+  .brand {
+    margin-right: auto;
+  }
+
+  .brand img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .brand-text strong {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    width: 100%;
+    order: 3;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+  .nav-actions {
+    gap: 12px;
+  }
+
+  .login-btn {
+    font-size: 13px;
+  }
+
+  .get-started {
+    padding: 10px 17px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 680px;
+    padding: 65px 22px;
+  }
+
+  .hero-content {
+    margin: 0;
+    max-width: 100%;
+  }
+
+  .hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 10vw, 58px);
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 30px;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    width: min(100%, 290px);
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+  .nav-actions {
+    gap: 8px;
+  }
+
+  .brand-text strong {
+    font-size: 18px;
+  }
+
+  .brand-text small {
+    font-size: 10px;
+  }
+
+  .nav-links {
+    gap: 10px 14px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+}
+
+
+/* =========================================
+   SECOND CONTAINER - ABOUT EVERAFTER
+========================================= */
+
+.about-section {
+  width: 100%;
+  min-height: 780px;
+  padding: 48px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  background: #FFF9F0;
+}
+
+/* LEFT SIDE - IMAGE */
+
+.about-image {
+  width: 100%;
+  height: 550px;
+  padding: 10px;
+  border: 1px solid #DED2BD;
+  border-radius: 20px;
+  background: #FFFFFF;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* RIGHT SIDE - CONTENT */
+
+.about-content {
+  width: 100%;
+  padding-left: 0;
+}
+
+.about-label {
+  color: #80601F;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  margin-bottom: 24px;
+}
+
+.about-content h2 {
+  color: #23191A;
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.about-description {
+  color: #554243;
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+/* DIVIDER */
+
+.about-divider {
+  width: 100%;
+  height: 1px;
+  background: #D8CCBA;
+  margin: 20px 0 30px;
+}
+
+/* STATISTICS */
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.stat-item h3 {
+  color: #720019;
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.stat-item p {
+  color: #554243;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .about-section {
+    padding: 60px 6%;
+    gap: 28px;
+  }
+
+  .about-image {
+    height: 550px;
+  }
+
+  .about-content h2 {
+    font-size: 32px;
+  }
+
+  .about-description {
+    font-size: 15px;
+  }
+
+  .stat-item h3 {
+    font-size: 24px;
+  }
+
+  .stat-item p {
+    font-size: 12px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .about-section {
+    grid-template-columns: 1fr;
+    padding: 45px 6%;
+    gap: 35px;
+  }
+
+  .about-image {
+    height: 420px;
+  }
+
+  .about-content h2 {
+    font-size: 32px;
+  }
+
+  .about-description {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .about-stats {
+    gap: 8px;
+  }
+
+  .stat-item h3 {
+    font-size: 22px;
+  }
+
+  .stat-item p {
+    font-size: 11px;
+  }
+}
+
+
+/* =========================================
+   THIRD CONTAINER
+   WEDDING PLANNING SERVICES
+========================================= */
+
+.wedding-services-section {
+  width: 100%;
+  padding: 55px 10%;
+  background-color: #F8F0E5;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* SECTION HEADER */
+
+.wedding-services-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 45px;
+  margin-bottom: 30px;
+}
+
+.wedding-services-title {
+  flex: 1;
+}
+
+.wedding-services-label {
+  color: #7B5800;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.3px;
+  margin-bottom: 7px;
+}
+
+.wedding-services-title h2 {
+  color: #23191A;
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.wedding-services-intro {
+  width: 39%;
+  color: #554243;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* SERVICES GRID */
+
+.wedding-services-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 22px;
+  row-gap: 22px;
+}
+
+/* SERVICE CARD */
+
+.wedding-service-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border: 1px solid #DED5C8;
+  border-radius: 12px;
+}
+
+/* CARD IMAGE */
+
+.wedding-service-card img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* CARD CONTENT */
+
+.wedding-service-content {
+  min-height: 175px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.wedding-service-content h3 {
+  color: #23191A;
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 5px;
+}
+
+.wedding-service-content p {
+  color: #554243;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
+
+.wedding-service-content span {
+  color: #720019;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: auto;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+  .wedding-services-section {
+    padding: 50px 6%;
+  }
+
+  .wedding-services-header {
+    gap: 25px;
+  }
+
+  .wedding-services-title h2 {
+    font-size: 27px;
+  }
+
+  .wedding-services-intro {
+    font-size: 14px;
+  }
+
+  .wedding-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wedding-service-card img {
+    height: 220px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .wedding-services-section {
+    padding: 40px 6%;
+  }
+
+  .wedding-services-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .wedding-services-title h2 {
+    font-size: 26px;
+  }
+
+  .wedding-services-intro {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .wedding-services-grid {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+
+  .wedding-service-card img {
+    height: 220px;
+  }
+
+  .wedding-service-content {
+    min-height: 155px;
+    padding: 18px;
+  }
+
+  .wedding-service-content h3 {
+    font-size: 20px;
+  }
+
+  .wedding-service-content p {
+    font-size: 14px;
+  }
+}
+
+
+/* =========================================
+   FOURTH CONTAINER - DESTINATION WEDDINGS
+========================================= */
+
+.destination-section {
+  width: 100%;
+  min-height: 530px;
+  padding: 75px 10%;
+  background-color: #FBF5EC;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* SECTION HEADER */
+
+.destination-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.destination-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.destination-label {
+  color: #7B5800;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  margin-bottom: 6px;
+}
+
+.destination-heading h2 {
+  color: #23191A;
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0;
+}
+
+/* EXPLORE DESTINATIONS BUTTON */
+
+.destination-explore-btn {
+  color: #FFFFFF;
+  background-color: #720019;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 30px;
+  white-space: nowrap;
+}
+
+.destination-explore-btn:hover {
+ background-color: #700520d9;;
+}
+
+/* DESTINATION GRID */
+
+.destination-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* DESTINATION CARD */
+
+.destination-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  border: 1px solid #DED5C8;
+  border-radius: 12px;
+}
+
+/* DESTINATION IMAGE */
+
+.destination-card img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* DESTINATION CARD CONTENT */
+
+.destination-card-content {
+  min-height: 105px;
+  padding: 16px 18px;
+}
+
+.destination-card-content h3 {
+  color: #23191A;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 5px;
+}
+
+.destination-card-content p {
+  color: #554243;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+  .destination-section {
+    padding: 60px 5%;
+  }
+
+  .destination-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+  .destination-section {
+    padding: 45px 6%;
+  }
+
+  .destination-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .destination-heading h2 {
+    font-size: 28px;
+  }
+
+  .destination-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .destination-card img {
+    height: 150px;
+  }
+
+  .destination-card-content {
+    padding: 13px;
+    min-height: 100px;
+  }
+
+  .destination-card-content h3 {
+    font-size: 17px;
+  }
+
+  .destination-card-content p {
+    font-size: 12px;
+  }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+
+  .destination-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .destination-card img {
+    height: 200px;
+  }
+
+}
+
+/* =====================================
+   FIFTH CONTAINER - HOW IT WORKS
+===================================== */
+
+.how-it-works-section {
+  width: 100%;
+  min-height: 560px;
+  padding: 100px 10%;
+  background: #F8F0E5;
+  border-top: 1px solid #DED4C5;
+  border-bottom: 1px solid #DED4C5;
+}
+
+.how-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.how-eyebrow {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  color: #7B5800;
+  margin-bottom: 10px;
+}
+
+.how-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size:34px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #23191A;
+}
+
+.how-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  width: 100%;
+}
+
+.how-card {
+  min-height: 20px;
+  padding: 30px;
+  background: #FFFFFF;
+  border: 1px solid #DCD4C8;
+  border-radius: 15px;
+}
+
+.how-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #F8F0E0;
+  color: #412D00;
+  margin-bottom: 15px;
+}
+
+.how-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.how-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #23191A;
+  margin-bottom: 10px;
+}
+
+.how-card p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #554243;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .how-it-works-section {
+    padding: 80px 5%;
+  }
+
+  .how-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+  .how-it-works-section {
+    padding: 60px 22px;
+  }
+
+  .how-header h2 {
+    font-size: 32px;
+  }
+
+  .how-cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .how-card {
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .how-card h3 {
+    font-size: 21px;
+  }
+
+  .how-card p {
+    font-size: 14px;
+  }
+}
+
+
+/* =====================================
+   SIXTH CONTAINER - FEATURED VENDORS
+===================================== */
+
+.featured-vendors-section {
+  width: 100%;
+  padding: 80px 10% 70px;
+  background: #FFF9F0;
+}
+
+.vendors-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 38px;
+}
+
+.vendors-eyebrow {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  color: #7B5800;
+  margin-bottom: 8px;
+}
+
+.vendors-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #23191A;
+}
+
+.vendors-signin {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #720019;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.vendor-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.vendor-card {
+  min-width: 0;
+  background: #FFFFFF;
+  border: 1px solid #D9D0C4;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.vendor-card > img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.vendor-info {
+  padding: 25px 30px;
+}
+
+.vendor-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.vendor-category {
+  display: inline-block;
+  padding: 4px 13px;
+  border-radius: 20px;
+  background: #DCE7E1;
+  color: #13261D;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.vendor-rating {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color: #7B5800;
+}
+
+.vendor-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #23191A;
+  margin-bottom: 5px;
+}
+
+.vendor-info p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #554243;
+}
+
+.vendor-footer {
+  min-height: 78px;
+  padding: 15px 30px;
+  border-top: 1px solid #DED5CB;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.vendor-footer span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #23191A;
+}
+
+.vendor-footer button {
+  padding: 6px 16px;
+  border: 1px solid #720019;
+  border-radius: 25px;
+  background: transparent;
+  color: #720019;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .featured-vendors-section {
+    padding: 70px 5%;
+  }
+
+  .vendor-cards {
+    gap: 18px;
+  }
+
+  .vendor-card > img {
+    height: 200px;
+  }
+
+  .vendor-info {
+    padding: 20px;
+  }
+
+  .vendor-info h3 {
+    font-size: 21px;
+  }
+
+  .vendor-footer {
+    padding: 15px 20px;
+  }
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 750px) {
+  .featured-vendors-section {
+    padding: 60px 22px;
+  }
+
+  .vendors-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .vendors-heading h2 {
+    font-size: 32px;
+  }
+
+  .vendor-cards {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .vendor-card > img {
+    height: 230px;
+  }
+
+  .vendor-info {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 400px) {
+  .vendor-footer {
+    padding: 14px;
+  }
+
+  .vendor-footer span {
+    font-size: 14px;
+  }
+
+  .vendor-footer button {
+    padding: 8px 13px;
+    font-size: 12px;
+  }
+}
+/* =====================================
+   SEVENTH CONTAINER - WEDDING GALLERY
+===================================== */
+
+.wedding-gallery-section {
+  width: 100%;
+  padding: 80px 10%;
+  background: #F8F0E5;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.gallery-eyebrow {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  color: #7B5800;
+  margin-bottom: 10px;
+}
+
+.gallery-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 600;
+  color: #23191A;
+}
+
+.gallery-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.gallery-card {
+  width: 100%;
+  height: 530px;
+  overflow: hidden;
+  border-radius: 15px;
+  border: 1px solid #DED5C8;
+  background: #FFFFFF;
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.05);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .wedding-gallery-section {
+    padding: 70px 5%;
+  }
+
+  .gallery-cards {
+    gap: 18px;
+  }
+
+  .gallery-card {
+    height: 260px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 750px) {
+  .wedding-gallery-section {
+    padding: 60px 22px;
+  }
+
+  .gallery-header h2 {
+    font-size: 32px;
+  }
+
+  .gallery-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .gallery-card {
+    height: 280px;
+  }
+}
+
+
+
+/* ==========================================
+   EIGHTH CONTAINER - BUILD YOUR DREAM WEDDING
+========================================== */
+
+.dream-wedding-section {
+  width: 100%;
+  background: #FFF9F0;
+  padding: 90px 8% 80px;
+  box-sizing: border-box;
+}
+
+.dream-wedding-card {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 36px;
+  background: #FFFFFF;
+  border: 1px solid #E8D7B9;
+  border-radius: 17px;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+
+.dream-wedding-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.dream-wedding-header p {
+  font-family: 'Poppins', sans-serif;
+  color: #7B5800;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing:1px;
+  margin: 0 0 10px;
+}
+
+.dream-wedding-header h2 {
+  font-family: 'Playfair Display', serif;
+  color: #23191A;
+  font-size: 38px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* FORM GRID */
+
+.wedding-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  row-gap: 16px;
+  column-gap:10px;
+}
+
+
+/* FORM GROUP */
+
+.wedding-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.wedding-form-group label {
+  font-family: 'Poppins', sans-serif;
+  color: #23191A;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.wedding-form-group select,
+.wedding-form-group input {
+  width: 95%;
+  height: 45px;
+  padding:0 12px ;
+  background: #FFF9F0;
+  border: 1px solid #E2D5C9;
+  border-radius: 13px;
+  outline: none;
+  color: #23191A;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.wedding-form-group select:focus,
+.wedding-form-group input:focus {
+  border-color: #54081E;
+}
+
+/* START PLANNING BUTTON */
+
+.dream-wedding-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.dream-wedding-button button {
+  padding:15px 32px;
+  border: none;
+  border-radius: 35px;
+  background: #720019;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dream-wedding-button button span {
+  margin-left: 10px;
+  font-size: 16px;
+}
+
+.dream-wedding-button button:hover {
+  background: #5C1026;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .dream-wedding-card {
+    padding: 30px;
+  }
+
+  .wedding-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dream-wedding-header h2 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dream-wedding-section {
+    padding: 50px 5%;
+  }
+
+  .dream-wedding-card {
+    padding: 25px 18px;
+  }
+
+  .wedding-form {
+    grid-template-columns: 1fr;
+  }
+
+  .dream-wedding-header h2 {
+    font-size: 28px;
+  }
+
+  .dream-wedding-button button {
+    width: 100%;
+  }
+}
+
+
+
+/* =====================================
+   NINETH CONTAINER - TESTIMONIALS
+===================================== */
+
+.testimonials-section {
+  width: 100%;
+  padding: 80px 10%;
+  background: #FBF5EC;
+  box-sizing: border-box;
+}
+
+/* TESTIMONIAL HEADER */
+
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.testimonials-eyebrow {
+  color: #720019;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.testimonials-header h2 {
+  font-family: 'Playfair Display', serif;
+ color: #23191A;
+  font-size:34px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* TESTIMONIAL CARDS */
+
+.testimonial-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.testimonial-card {
+  background: #FFFFFF;
+  padding: 30px 25px;
+  border: 1px solid #E9DED0;
+  border-radius: 8px;
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(70, 35, 35, 0.10);
+}
+
+/* TESTIMONIAL TEXT */
+
+.testimonial-text {
+  font-family: 'Poppins', sans-serif;
+ color: #23191A;
+  font-size: 15px;
+  line-height: 1.9;
+  margin: 0 0 20px;
+}
+
+/* HORIZONTAL DIVIDER */
+
+.testimonial-divider {
+  width: 100%;
+  height: 1px;
+  background: #720019;
+  margin: 5px 0 20px;
+}
+
+/* COUPLE DETAILS */
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height:0.9;
+}
+
+/* CIRCULAR COUPLE PHOTO */
+
+.testimonial-photo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #D4AF75;
+  flex-shrink: 0;
+}
+
+.testimonial-author h4 {
+  font-family: 'Poppins', sans-serif;
+  color: #720019;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 5px;
+}
+
+.testimonial-author span {
+  font-family: 'Poppins', sans-serif;
+  color: #554243;
+  font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .testimonial-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonials-header h2 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimonials-section {
+    padding: 60px 6%;
+  }
+
+  .testimonial-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-header h2 {
+    font-size: 28px;
+  }
+}
+
+/* =====================================
+   FOOTER CONTAINER
+===================================== */
+
+.footer-section {
+  width: 100%;
+  background: #2B1114;
+  color: #F8EDE5;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+/* MAIN FOOTER */
+
+.footer-container {
+  max-width: 1520px;
+  margin: 0 auto;
+  padding: 60px 10% 55px;
+  display: grid;
+  grid-template-columns: 1.25fr 1.1fr 1.1fr 1.25fr;
+  column-gap: 55px;
+  box-sizing: border-box;
+}
+
+/* BRAND LOGO */
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.footer-logo img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #D4AF75;
+}
+
+.footer-logo h2 {
+  font-family: 'Playfair Display', serif;
+  color: #FFF9F0;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* BRAND DESCRIPTION */
+
+.footer-brand > p {
+  color: #FFF9F0CC;
+  font-size: 13px;
+  font-family: 'Poppins', sans-serif;
+  margin: 0 0 25px;
+  white-space: nowrap;
+}
+
+/* SOCIAL ICONS */
+
+.footer-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-icon {
+  border: 1px solid rgba(212, 175, 117, 0.45);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  color: #D4AF75;
+  text-decoration: none;
+  padding: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.social-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.social-icon:hover {
+  background: #D4AF75;
+  color: #2B1114;
+  border-color: #D4AF75;
+  transform: translateY(-3px);
+}
+
+/* FOOTER HEADINGS */
+
+.footer-links h3,
+.footer-contact h3 {
+  font-family: 'Poppins', sans-serif;
+  color: #D4AF75;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 3px 0 14px;
+}
+
+/* QUICK LINKS AND SERVICES */
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-links a {
+  color: #FFF9F0D9;
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 7px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #D4AF75;
+}
+
+/* CONTACT DETAILS */
+
+.footer-contact p {
+  color: #FFF9F0D9;
+  font-size: 13px;
+  margin: 0 0 7px;
+  line-height: 1.6;
+}
+
+/* BOTTOM FOOTER */
+
+.footer-bottom {
+  width: 100%;
+  border-top: 1px solid rgba(212, 175, 117, 0.25);
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.footer-bottom p {
+  color: #CFC0BC;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .footer-brand > p {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    padding: 45px 7%;
+    gap: 35px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    padding: 20px 7%;
+  }
+}

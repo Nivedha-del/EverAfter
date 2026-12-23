@@ -1,0 +1,620 @@
+
+/* CLIENT SIDEBAR */
+
+.client-sidebar {
+ width: 240px;
+  min-width: 240px;
+  height: auto;
+  min-height: 100vh;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-right: 1px solid #f3d8c4;
+  padding: 18px 35px 20px 25px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* LOGO */
+
+.client-logo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 25px;
+}
+
+.client-logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #D4AF75;
+  object-fit: contain;
+}
+.client-logo-text{
+    line-height:20px;
+}
+.client-logo-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: #720019;
+  margin: 0;
+  font-weight: 600;
+}
+
+.client-logo-text p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #7B5800;
+  margin: 2px 0 0;
+}
+
+/* NAVIGATION */
+
+.client-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.client-navigation a,
+.sidebar-bottom a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+    padding: 6px 8px;
+  box-sizing: border-box;
+  border-radius: 30px;
+  text-decoration: none;
+  color: #554243;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  transition: all 0.3s ease;
+}
+
+.client-navigation a span,
+.sidebar-bottom a span {
+  font-size: 16px;
+}
+
+/* HOVER */
+
+.client-navigation a:hover,
+.sidebar-bottom a:hover {
+  background: #FFF9F0;
+  color: #800020;
+}
+
+/* ACTIVE */
+
+.client-navigation a.active {
+  background: #720019;
+  color: #FFFFFF;
+  font-weight: 500;
+}
+
+/* BOTTOM MENU */
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #e8e1dc;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-bottom a:last-child {
+  color: #720019;
+}
+
+/* CLIENT PORTAL MAIN LAYOUT */
+
+.client-portal {
+  display: flex;
+  min-height: 100vh;
+  background: #fdf9ef;
+}
+
+.client-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  background: #fdf9ef;
+}
+
+/* TOP NAVBAR */
+
+.client-navbar {
+   height: 72px;
+  padding: 0 26px;
+  background: #FFFDF9;
+  border-bottom: 1px solid #ded7c9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+/* DASHBOARD CONTENT */
+
+.client-dashboard {
+ padding: 28px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* NAVBAR LEFT */
+
+.navbar-left h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #23191A;
+  margin: 0;
+}
+
+/* NAVBAR RIGHT */
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.navbar-couple-info {
+  text-align: right;
+}
+
+.navbar-couple-info h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #23191A;
+  margin: 0;
+}
+
+.navbar-couple-info p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color: #7B5800;
+  margin: 2px 0 0;
+}
+
+/* PROFILE IMAGE */
+
+.navbar-profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #D4AF75;
+  background-image: url('../../assets/wed_gallery_1.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* WEDDING WELCOME SECTION */
+
+.wedding-welcome {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.welcome-content {
+  max-width: 600px;
+}
+
+.muhurtham-badge {
+  display: inline-block;
+  background: #F7ECEE;
+  color: #720019;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.welcome-content h1 {
+  font-family: 'Playfair Display', serif;
+ font-size: 34px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: #23191A;
+}
+
+.welcome-content p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #554243;
+  margin-bottom: 20px;
+}
+
+.wedding-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #23191A;
+}
+
+.countdown-card {
+  min-width: 170px;
+  text-align: center;
+  background: #720019;
+  border-radius: 14px;
+  padding: 30px 10%;
+}
+
+.countdown-card p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px ;
+  color: #D4AF75;
+  letter-spacing: 1px;
+}
+
+.countdown-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 54px;
+  margin: 5px 0;
+  color: #FFFFFF;
+}
+
+.countdown-card span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #FFFFFFE6;
+}
+
+/* SUMMARY CARDS */
+
+.dashboard-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.summary-card {
+  background: #ffffff;
+  border: 1px solid #e9e1d7;
+  border-radius: 13px;
+   padding: 18px;
+}
+
+.summary-card p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #23191A;
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.summary-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: #23191A;
+  margin: 0 0 10px;
+}
+
+.summary-card span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #554243;
+}
+
+/* MIDDLE DASHBOARD */
+
+.dashboard-middle {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.booking-card,
+.tasks-card {
+  background: #ffffff;
+  border: 1px solid #e9e1d7;
+  border-radius: 13px;
+  padding: 23px;
+  min-width: 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: #23191A;
+  margin: 0;
+}
+
+.section-heading a {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color: #720019;
+  text-decoration: none;
+  font-weight: 450;
+}
+
+.section-heading a:hover{
+     text-decoration: underline ;
+}
+/* BOOKING ITEMS */
+
+.booking-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid #d3b893;
+}
+
+.booking-item:last-child {
+  border-bottom: none;
+}
+
+.booking-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #DCE7E1;
+  color: #13261D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.booking-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.booking-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #23191A;
+  margin: 0 0 5px;
+}
+
+.booking-info p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #554243;
+  margin: 0;
+}
+
+.status-confirmed,
+.status-pending {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 15px;
+  white-space: nowrap;
+}
+
+.status-confirmed {
+  background: #DCE7E1;
+  color: #13261D;
+}
+
+.status-pending {
+  background: #F8F0E0;
+  color: #412D00;
+}
+
+/* UPCOMING TASKS */
+
+.task-item {
+  padding: 14px 12px;
+  margin-bottom: 10px;
+  background: #F8F1E6;
+  border: 1px solid #E9DDCC;
+  border-radius: 12px;
+  line-height: 1.5;
+}
+
+.task-item p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  color: #23191A;
+  margin: 0 0 7px;
+}
+
+.task-item span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color: #720019;
+}
+
+.manage-tasks-button {
+  width: 100%;
+  padding: 10px 0;
+  border: 1px solid #720019;
+  color: #720019;
+  background: #ffffff;
+  border-radius: 25px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 18px;
+  cursor: pointer;
+}
+
+.manage-tasks-button:hover {
+  background: #F8F0E0;
+}
+
+/* RECENTLY VIEWED VENDORS */
+
+.recent-vendors-section {
+  margin-bottom: 30px;
+}
+
+.vendor-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.vendor-card {
+  background: #ffffff;
+  border: 1px solid #e9e1d7;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.vendor-image {
+  width: 100%;
+  height: 155px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* FEATURED VENDORS IMAGES */
+
+.decoration-image {
+  background-image: url('../../assets/madurai_decoration.jpeg');
+}
+
+.catering-image {
+  background-image: url('../../assets/kumbakonam_catering.jpeg');
+}
+
+.photography-image {
+  background-image: url('../../assets/chettinad_photography.jpeg');
+}
+
+.vendor-card-content {
+  padding: 15px;
+}
+
+.vendor-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color: #947744;
+  margin-bottom: 9px;
+}
+
+/* CATEGORY BADGES */
+
+.vendor-meta span:first-child {
+  display: inline-block;
+  background: #DCE7E1;
+  color: #13261D;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.vendor-card-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: #23191A;
+  margin: 0 0 6px;
+}
+
+.vendor-card-content p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #554243;
+  margin: 0;
+}
+
+.vendor-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 13px 15px;
+  border-top: 1px solid #eee9e2;
+}
+
+.vendor-card-footer span,
+.vendor-card-footer a {
+  font-family: 'Poppins', sans-serif;
+}
+
+.vendor-card-footer span {
+   color: #23191A;
+    font-size: 15px;
+}
+
+
+.vendor-card-footer a {
+  color: #720019;
+  text-decoration: none;
+    font-size: 12px;
+}
+
+.vendor-card-footer a:hover{
+  text-decoration: underline ;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .dashboard-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-middle {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .client-sidebar {
+    display: none;
+  }
+
+  .client-main {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .client-dashboard {
+    padding: 18px;
+  }
+
+  .wedding-welcome {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dashboard-summary,
+  .vendor-cards {
+    grid-template-columns: 1fr;
+  }
+}
