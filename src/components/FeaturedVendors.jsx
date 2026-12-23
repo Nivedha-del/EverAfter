@@ -1,7 +1,7 @@
 
 import maduraiDecorationImage from '../assets/madurai_decoration.jpeg'
-import kumbakonamCateringImage from '../assets/kumbakonam_catering.jpeg'
-import chettinadPhotographyImage from '../assets/chettinad_photography.jpeg'
+import kumbakonamCateringImage from "../assets/Kumbakonam_catering.jpeg";
+import chettinadPhotographyImage from "../assets/chettinad_Photography.jpeg";
 
 
 function FeaturedVendors() {
